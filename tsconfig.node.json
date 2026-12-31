@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["ES2023"], "module": "ESNext", "moduleResolution": "bundler",
+    "strict": true, "noUnusedLocals": true, "noUnusedParameters": true, "skipLibCheck": true, "noEmit": true, "isolatedModules": true,
+    "types": ["node"], "tsBuildInfoFile": "node_modules/.cache/node.tsbuildinfo"
+  },
+  "include": ["server", "tests/server", "vite.config.ts"]
+}
